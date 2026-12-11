@@ -15,9 +15,9 @@ from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
 TEN_CONG_TY = "PNJ"
-TEN_BOT = "Trợ lý PNJ"
+TEN_BOT = "Lumi"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Dạ em chào anh/chị, em là trợ lý AI của PNJ. Em giải đáp về đặt hàng, giao hàng, đổi trả, hoàn tiền, thu đổi và bảo hành trang sức ạ."
+LOI_CHAO = "Dạ em chào anh/chị, em là Lumi - trợ lý AI của PNJ. Em giải đáp về đặt hàng, giao hàng, đổi trả, hoàn tiền, thu đổi và bảo hành trang sức ạ."
 CAU_HOI_GOI_Y = [
    "PNJ có tính phí giao hàng không?",
     "Trang sức vàng được bảo hành bao lâu?",
