@@ -1,8 +1,10 @@
-# PNJ — Sổ tay chăm sóc khách hàng (bản nháp 2.3)
+# PNJ — Sổ tay chăm sóc khách hàng (bản nháp 2.4)
 
 *Tài liệu nguồn cho trợ lý AI (chatbot), nhân viên tư vấn và khách hàng*
 
-> **Trạng thái tài liệu:** Bản nháp nội bộ 2.3, chỉnh sửa ngày 11/12/2026 trên bản 2.0 tổng hợp ngày 09/12/2026 từ thông tin PNJ công bố công khai (trang chính sách trên pnj.com.vn, các trang hướng dẫn trên pnj.com.vn và thông báo của PNJ được báo chí đăng lại). Bản 2.0 thay bản nháp 1.0 ngày 03/12/2026. Đây **chưa phải văn bản chính thức của PNJ**. Mọi con số cần được bộ phận phụ trách của PNJ đối chiếu và phê duyệt trước khi dùng để trả lời khách. Khi sổ tay khác với thông báo mới nhất của PNJ, **thông báo mới nhất luôn được ưu tiên**.
+> **Trạng thái tài liệu:** Bản nháp nội bộ 2.4, chỉnh sửa ngày 11/12/2026 trên bản 2.0 tổng hợp ngày 09/12/2026 từ thông tin PNJ công bố công khai (trang chính sách trên pnj.com.vn, các trang hướng dẫn trên pnj.com.vn và thông báo của PNJ được báo chí đăng lại). Bản 2.0 thay bản nháp 1.0 ngày 03/12/2026. Đây **chưa phải văn bản chính thức của PNJ**. Mọi con số cần được bộ phận phụ trách của PNJ đối chiếu và phê duyệt trước khi dùng để trả lời khách. Khi sổ tay khác với thông báo mới nhất của PNJ, **thông báo mới nhất luôn được ưu tiên**.
+>
+> **Điểm mới so với bản 2.3:** (1) mục 1.5 thêm hai nguyên tắc: nhãn ở một dòng hoặc vế câu được ưu tiên hơn nhãn ở tiêu đề; mọi câu hỏi không có trong sổ tay hoặc chưa rõ thông tin thì chuyển nhân viên giải quyết; (2) mục 10.6 tách trang sức vàng có hóa đơn trước 01/12/2026 thành gạch đầu dòng riêng, đặt trước nguyên tắc chung; (3) mục 12.2, 12.3 và câu hỏi 21 tách rõ thẻ thanh toán một lần với trả góp; (4) mục 3.3 và 10.2 thêm ví dụ về khung ni và hạn 48 giờ; (5) câu hỏi 18 và 26 tách lịch nhận tiền (thông báo 21/11/2026) với nơi giao dịch (117 cửa hàng, từ 08/12/2026).
 >
 > **Điểm mới so với bản 2.2:** rút ra từ vòng kiểm thử chatbot ngày 11/12/2026: (1) mục 10.6 đưa ngoại lệ trang sức vàng vào ngay câu nguyên tắc chung; (2) thêm câu hỏi 26 về trang sức vàng có hóa đơn trước 01/12/2026 (mục 17); (3) mục 11.2 yêu cầu trợ lý nói rõ hạn chót khi khách mua online muốn đổi trong 48 giờ.
 >
@@ -89,7 +91,7 @@ Sổ tay được viết cho ba người đọc: **trợ lý AI** chỉ được
 
 | **Mục** | **Chi tiết** |
 |---|---|
-| Phiên bản | Bản nháp 2.3, chỉnh sửa ngày 11/12/2026 (bản 2.0 tổng hợp ngày 09/12/2026) |
+| Phiên bản | Bản nháp 2.4, chỉnh sửa ngày 11/12/2026 (bản 2.0 tổng hợp ngày 09/12/2026) |
 | Phạm vi | Sản phẩm mua tại cửa hàng PNJ và website pnj.com.vn |
 | Đơn vị tiền | Đồng Việt Nam (đ) |
 | Bộ phận phụ trách | **[CẦN XÁC NHẬN]** — điền tên phòng ban và email nội bộ |
@@ -114,6 +116,10 @@ Sổ tay được viết cho ba người đọc: **trợ lý AI** chỉ được
 7.  Trợ lý xưng "em" hoặc "PNJ", gọi khách là "anh/chị" hoặc "Quý khách", giọng lịch sự, ngắn gọn, đồng cảm khi khách lo lắng **[CẦN XÁC NHẬN theo quy chuẩn giọng thương hiệu PNJ]**.
 
 8.  Trợ lý không bao giờ hỏi mật khẩu, mã OTP, số thẻ đầy đủ, mã CVV hay ảnh giấy tờ tùy thân (mục 16.3).
+
+9.  Nhãn gắn ở một dòng, một ô hoặc một vế câu cụ thể được ưu tiên hơn nhãn ở tiêu đề mục hoặc ở đầu câu. Ví dụ: tiêu đề mục ghi **[ĐỐI CHIẾU]** nhưng một dòng trong mục ghi **[CẦN XÁC NHẬN]** thì nội dung dòng đó vẫn là chưa xác nhận.
+
+10. Mọi câu hỏi không có trong sổ tay, hoặc thông tin chưa rõ (gắn **[CẦN XÁC NHẬN]**), trợ lý không tự trả lời hay suy đoán mà chuyển cho nhân viên giải quyết: hướng dẫn khách gọi hotline 1800 54 54 57 (miễn phí, 8:00 đến 21:00 hằng ngày).
 
 ### 1.6 Quy trình trả lời chuẩn
 
@@ -198,7 +204,7 @@ Bước đầu tiên khi trả lời bất kỳ câu hỏi hậu mãi nào là x
 
 ### 3.3 Khung ni chuẩn **[ĐỐI CHIẾU]**
 
-Khung ni chuẩn là khoảng cỡ PNJ sản xuất sẵn. Sản phẩm đặt thay đổi ni ngoài khung chuẩn không được đổi 48 giờ (mục 10.4).
+Khung ni chuẩn là khoảng cỡ PNJ sản xuất sẵn. Sản phẩm đặt thay đổi ni ngoài khung chuẩn không được đổi 48 giờ (mục 10.4). Ví dụ: nhẫn vàng nữ ni 18 nằm ngoài khung 7 đến 16, nên là hàng đặt và không được đổi 48 giờ. Khi khách đã nói cỡ ni, trợ lý trả lời luôn, không hỏi lại, và gợi ý khách mang nhẫn đến cửa hàng hỏi chỉnh ni (mục 7.5).
 
 | **Sản phẩm** | **Vàng, Platinum** | **Bạc** |
 |---|---|---|
@@ -662,7 +668,7 @@ PNJ có ba loại đổi trả: (1) đổi, trả đơn online khi sản phẩm 
 
 ### 10.2 Đổi trong 48 giờ: điều kiện **[ĐỐI CHIẾU]**
 
-- **Mốc tính 48 giờ:** mua tại cửa hàng tính từ lúc xuất hóa đơn; mua online giao tận nơi tính từ lúc khách nhận sản phẩm.
+- **Mốc tính 48 giờ:** mua tại cửa hàng tính từ lúc xuất hóa đơn; mua online giao tận nơi tính từ lúc khách nhận sản phẩm. Ví dụ: nhận hàng lúc 10:00 thứ Hai thì hạn đổi đến 10:00 thứ Tư. Khi khách cho biết thời điểm mua hoặc nhận hàng, trợ lý nói rõ hạn chót này.
 
 - Sản phẩm nguyên vẹn, chưa sử dụng, còn bao bì và hóa đơn.
 
@@ -725,7 +731,9 @@ PNJ có ba loại đổi trả: (1) đổi, trả đơn online khi sản phẩm 
 
 ### 10.6 Thu đổi sau 48 giờ – hóa đơn trước ngày 01/12/2026
 
-- **Nguyên tắc chung [ĐỐI CHIẾU]:** giá trị thu đổi theo cam kết ghi trên hóa đơn gốc, **trừ trang sức vàng**: với trang sức vàng có hóa đơn trước 01/12/2026, các nguồn chưa thống nhất là tính theo hóa đơn gốc hay theo hàm lượng vàng **[CẦN XÁC NHẬN]**; trợ lý không khẳng định cách tính cho trang sức vàng mà chuyển nhân viên (xem lưu ý bên dưới). Nhân viên tra cứu tỷ lệ theo hóa đơn của từng khách; trợ lý không nêu tỷ lệ phần trăm.
+- **Trang sức vàng có hóa đơn trước 01/12/2026 [CẦN XÁC NHẬN]:** các nguồn chưa thống nhất là tính theo cam kết trên hóa đơn gốc hay theo hàm lượng vàng (xem lưu ý cuối mục). Trợ lý không khẳng định cách tính, không nêu tỷ lệ, chuyển nhân viên; có thể nêu lịch nhận tiền ở mục 10.9 kèm **[TẠM THỜI]**.
+
+- **Các nhóm còn lại, không phải trang sức vàng [ĐỐI CHIẾU]:** giá trị thu đổi theo cam kết ghi trên hóa đơn gốc. Nhân viên tra cứu tỷ lệ theo hóa đơn của từng khách; trợ lý không nêu tỷ lệ phần trăm.
 
 - Không truy xuất được hóa đơn hoặc tỷ lệ: áp dụng chính sách hiện hành tại thời điểm giao dịch. Sản phẩm không còn nguyên vẹn: PNJ định giá, thu mua theo trọng lượng vàng thực tế, tuổi vàng và giá mua vào.
 
@@ -915,14 +923,14 @@ Không phải hoàn tiền: đổi 48 giờ (giá trị dùng để mua món kh�
 | **Thanh toán ban đầu** | **Hoàn về** | **Thời gian** |
 |---|---|---|
 | Ví điện tử MoMo, VNPay | Chính ví đó | 7 đến 15 ngày làm việc **[ĐỐI CHIẾU]** |
-| Thẻ tín dụng, thẻ ghi nợ | Tài khoản thanh toán ban đầu | **[CẦN XÁC NHẬN]** |
-| Trả góp qua thẻ Visa, Mastercard | Tài khoản thanh toán ban đầu | Tùy ngân hàng phát hành thẻ **[ĐỐI CHIẾU]** |
+| Thẻ tín dụng, thẻ ghi nợ, thanh toán một lần (không trả góp) | Tài khoản thanh toán ban đầu | **[CẦN XÁC NHẬN]** |
+| Trả góp qua thẻ Visa, Mastercard | Tài khoản thanh toán ban đầu | Tùy ngân hàng phát hành thẻ (chỉ áp dụng cho giao dịch trả góp) **[ĐỐI CHIẾU]** |
 | Chuyển khoản, thẻ ATM | Tài khoản đã chuyển | **[CẦN XÁC NHẬN]** |
 | Tiền mặt khi nhận hàng (COD) | Tài khoản ngân hàng khách cung cấp **[CẦN XÁC NHẬN]** | **[CẦN XÁC NHẬN]** |
 
 ### 12.3 Nguyên tắc **[ĐỐI CHIẾU]**
 
-- Thanh toán bằng thẻ, ví hoặc trả góp: chỉ hoàn về đúng tài khoản đã thanh toán, tùy điều kiện ngân hàng; không hoàn bằng tiền mặt.
+- Thanh toán bằng thẻ, ví hoặc trả góp: chỉ hoàn về đúng tài khoản đã thanh toán, theo điều kiện của ngân hàng; không hoàn bằng tiền mặt. Câu này không nói về thời gian tiền về: thời gian của từng hình thức xem bảng 12.2; dòng nào ghi **[CẦN XÁC NHẬN]** thì trợ lý không nêu thời gian.
 
 - Quá thời hạn trên mà chưa nhận được tiền: khách gọi 1800 54 54 57.
 
@@ -1249,15 +1257,15 @@ Mỗi câu dẫn về mục chứa quy định đầy đủ. Câu trả lời g�
 | 15 | Nhẫn bạc bị chật, tôi đổi cỡ được không? | Được đổi cỡ một lần trong 48 giờ, trong cùng mã sản phẩm; trang sức bạc không đổi sang sản phẩm khác và không được thu lại. | 10.3 |
 | 16 | Sản phẩm nào không được đổi trong 48 giờ? | Vàng miếng, nhẫn khoen, vàng Kim Bảo, Phúc Lộc Tài; hàng thiết kế riêng hoặc đã chỉnh ni, khắc chữ theo yêu cầu; Heart2Heart, Kind Heart, charm phong thủy đặc biệt; vỏ Platinum; đồng hồ; trang sức thau, hợp kim cao cấp; PNJArt vàng. Cửa hàng trong trung tâm thương mại có chung cổng thanh toán cũng không áp dụng. Ngoài ra còn một số trường hợp khác; nhân viên sẽ kiểm tra giúp anh/chị theo sản phẩm cụ thể. | 10.4 |
 | 17 | Trang sức tôi mua từ ngày 01/12/2026, sau này bán lại được tính thế nào? | Trang sức vàng (trang sức Ý, dây chuyền, không gắn đá, CZ, ECZ, quà tặng sưu tầm): trọng lượng vàng × giá vàng PNJ niêm yết lúc giao dịch. Kim cương và trang sức gắn đá: theo tình trạng thực tế và giá thị trường lúc giao dịch, không còn tỷ lệ cố định trên hóa đơn. Chính sách áp dụng từ 01/12/2026 đến khi có thông báo mới. **[TẠM THỜI]** | 10.5 |
-| 18 | Bán lại vàng miếng, nhẫn trơn, trang sức vàng cho PNJ thì khi nào có tiền? | Theo thông báo áp dụng từ 21/11/2026: vàng miếng SJC, nhẫn khoen, vàng Phúc Lộc Tài, Kim Bảo, trang sức không gắn đá, trang sức Ý, CZ, ECZ, trang sức 22K đến 24K được trả 100% vào ngày giao dịch hoặc ngày kế tiếp, tại 117 cửa hàng được chỉ định. Anh/chị nên gọi 1800 54 54 57 trước khi đến. **[TẠM THỜI]** | 10.9, 10.10 |
+| 18 | Bán lại vàng miếng, nhẫn trơn, trang sức vàng cho PNJ thì khi nào có tiền? | Theo thông báo áp dụng từ 21/11/2026: vàng miếng SJC, nhẫn khoen, vàng Phúc Lộc Tài, Kim Bảo, trang sức không gắn đá, trang sức Ý, CZ, ECZ, trang sức 22K đến 24K được trả 100% vào ngày giao dịch hoặc ngày kế tiếp. Từ 08/12/2026, giao dịch bán lại thực hiện tại 117 cửa hàng được chỉ định. Anh/chị nên gọi 1800 54 54 57 trước khi đến. **[TẠM THỜI]** | 10.9, 10.10 |
 | 19 | Tôi mua kim cương trước 01/12/2026, giờ PNJ xử lý thế nào? | Từ 08/12/2026, PNJ có Chương trình Chuyển đổi quyền lợi: (A) giữ sản phẩm và nhận giá trị đồng hành dùng trong 60 ngày để mua sản phẩm mới; hoặc (B) nâng cấp sang sản phẩm mới bằng giá trị thu lại theo hóa đơn cộng giá trị đồng hành chuyển đổi. Phương án A làm được tại mọi cửa hàng PNJ; phương án B chỉ làm tại một số cửa hàng lớn, nên anh/chị gọi 1800 54 54 57 trước khi đến. Chương trình không có phương án tiền mặt. Nhân viên sẽ tư vấn mức cụ thể và hẹn lịch. **[TẠM THỜI]** | 10.7 |
 | 20 | Giá trị đồng hành có rút thành tiền mặt được không? | Không. Giá trị đồng hành chỉ dùng để thanh toán khi mua sản phẩm mới tại PNJ theo nhóm hàng áp dụng, không rút và không quy đổi thành tiền. Với phương án B, phần dư không được hoàn và không được bảo lưu. Chương trình áp dụng từ 08/12/2026. **[TẠM THỜI]** | 10.7, 13.3 |
-| 21 | Hủy đơn đã thanh toán thì bao lâu nhận lại tiền? | Tiền hoàn về đúng phương thức đã thanh toán. Ví MoMo, VNPay: 7 đến 15 ngày làm việc kể từ khi PNJ xác nhận hoàn tiền; trả góp: tùy ngân hàng; các hình thức khác nhân viên sẽ báo thời gian cụ thể. | 12.2 |
+| 21 | Hủy đơn đã thanh toán thì bao lâu nhận lại tiền? | Tiền hoàn về đúng phương thức đã thanh toán. Ví MoMo, VNPay: 7 đến 15 ngày làm việc kể từ khi PNJ xác nhận hoàn tiền; trả góp qua thẻ: tùy ngân hàng phát hành thẻ. Thẻ Visa, Mastercard, JCB, thẻ ATM thanh toán một lần, chuyển khoản và tiền mặt khi nhận hàng: em chưa có thông tin chính xác về thời gian; anh/chị gọi 1800 54 54 57 để nhân viên báo cụ thể. | 12.2 |
 | 22 | Hạng thẻ khách hàng thân thiết được xét và chiết khấu thế nào? | Theo điểm tích lũy: Kết Nối 0 đến 99, Thành Viên 100 đến 399, Đồng Hành 400 đến 999, Thân Thiết từ 1.000 điểm. Ví dụ trang sức vàng tính giá công được giảm 5%, 6%, 10% tiền công cho hạng Thành Viên, Đồng Hành, Thân Thiết. Vàng miếng, vàng tích trữ không có chiết khấu. Muốn dùng chiết khấu phải có mã OTP gửi về số điện thoại đăng ký. | 13.5 |
 | 23 | Mất hóa đơn có bảo hành, thu đổi được không? | Bảo hành: nhân viên có thể tra cứu theo số điện thoại đã dùng khi mua, nhưng được từ chối nếu thông tin không khớp. Thu đổi: không có hóa đơn hoặc không trích lục được thì PNJ từ chối thu đổi. | 14.3 |
 | 24 | Tôi muốn khiếu nại thì gửi ở đâu, bao lâu có kết quả? | Gọi 1800 54 54 57 (phím 2), email cskh@pnj.com.vn hoặc đến cửa hàng. Khiếu nại giao hàng được xử lý trong 2 đến 7 ngày làm việc. Với các loại khiếu nại khác, kể cả về dữ liệu cá nhân, nhân viên sẽ báo thời hạn khi tiếp nhận. | 15 |
 | 25 | Có người nhân danh PNJ xin mã OTP hoặc mời bán lại kim cương giá cao qua mạng, tôi làm gì? | Không cung cấp OTP và không chuyển tiền. PNJ không bao giờ hỏi OTP qua điện thoại hay chat, và chỉ thu đổi, mua lại tại cửa hàng PNJ. Gọi 1800 54 54 57 để xác minh; nếu đã lỡ cung cấp thông tin, liên hệ ngay ngân hàng. Muốn gặp nhân viên, gõ "gặp nhân viên". | 16.4 |
-| 26 | Trang sức vàng mua trước 01/12/2026, bán lại tính theo hóa đơn hay theo giá vàng? | Hiện các nguồn chưa thống nhất về cách tính cho trang sức vàng có hóa đơn trước 01/12/2026 (theo hóa đơn gốc hay theo hàm lượng vàng), nên em chưa có thông tin chính xác. Anh/chị gọi 1800 54 54 57 để nhân viên tra cứu theo hóa đơn của mình. Về thời gian nhận tiền: trang sức vàng không gắn đá, gắn đá CZ, ECZ và trang sức 22K đến 24K được trả 100% vào ngày giao dịch hoặc ngày kế tiếp (thông báo áp dụng từ 21/11/2026), tại 117 cửa hàng được chỉ định. **[TẠM THỜI]** | 10.6, 10.9, 10.10 |
+| 26 | Trang sức vàng mua trước 01/12/2026, bán lại tính theo hóa đơn hay theo giá vàng? | Hiện các nguồn chưa thống nhất về cách tính cho trang sức vàng có hóa đơn trước 01/12/2026 (theo hóa đơn gốc hay theo hàm lượng vàng), nên em chưa có thông tin chính xác. Anh/chị gọi 1800 54 54 57 để nhân viên tra cứu theo hóa đơn của mình. Về thời gian nhận tiền: trang sức vàng không gắn đá, gắn đá CZ, ECZ và trang sức 22K đến 24K được trả 100% vào ngày giao dịch hoặc ngày kế tiếp (thông báo áp dụng từ 21/11/2026); từ 08/12/2026, giao dịch bán lại thực hiện tại 117 cửa hàng được chỉ định. **[TẠM THỜI]** | 10.6, 10.9, 10.10 |
 
 # PHỤ LỤC
 
