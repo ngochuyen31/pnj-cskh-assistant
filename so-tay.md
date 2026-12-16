@@ -380,7 +380,7 @@ Quy tắc trả lời: chỉ nêu thời gian ở hai dòng đầu. Với thẻ 
 | **Nhóm** | **Nguyên tắc tính giá trị** |
 |---|---|
 | Trang sức vàng: trang sức Ý, dây chuyền, không gắn đá, gắn đá CZ, ECZ, vàng miếng, quà tặng sưu tầm | Trọng lượng vàng thực tế × giá vàng PNJ niêm yết tại thời điểm thu đổi |
-| Trang sức gắn đá: kim cương rời, đá màu rời, trang sức kim cương, vỏ trang sức, trang sức đá màu, ngọc trai | Theo tình trạng thực tế và giá thị trường lúc giao dịch; không còn tỷ lệ phần trăm cố định trên hóa đơn |
+| Trang sức gắn đá: kim cương rời, đá màu rời, trang sức kim cương, vỏ trang sức, trang sức đá màu, ngọc trai | Theo tình trạng thực tế và giá thị trường lúc giao dịch (chỉ áp dụng cho hóa đơn từ 01/12/2026; hóa đơn trước ngày này xem mục 9.3, 9.4) |
 | Trang sức bạc | Không thu lại; chỉ đổi cỡ trong 48 giờ (mục 7.5) |
 | Đồng hồ | Chỉ đổi trả khi hãng xác nhận lỗi |
 
@@ -740,7 +740,7 @@ Ngứa, đỏ da khi đeo trang sức: tháo ra, ngừng đeo, hỏi ý kiến b
 | 11 | Mua online, mang ra cửa hàng đổi được không? | Không. PNJ không áp dụng đổi chéo kênh, hàng mua online không mang ra cửa hàng đổi. Hạn 48 giờ tính từ lúc nhận hàng; khách gọi ngay hotline để được hướng dẫn cách đổi trước hạn. | 7.2, 7.4 |
 | 12 | Nhẫn đặt ni ngoài khung có đổi được không? | Không đổi 48 giờ, vì là hàng đặt. Khách có thể mang đến cửa hàng để kiểm tra chỉnh ni. | 7.6, 11.1 |
 | 13 | Hủy đơn đã thanh toán thì bao lâu có tiền? | Hoàn về đúng phương thức đã trả. Ví MoMo, VNPay: 7 đến 15 ngày làm việc từ khi PNJ xác nhận; trả góp: tùy ngân hàng. Thẻ thanh toán một lần, chuyển khoản, COD: em chưa có thông tin chính xác về thời gian, anh/chị gọi hotline để nhân viên báo cụ thể. | 8.3 |
-| 14 | Mua trang sức từ 01/12/2026, sau này bán lại tính thế nào? | Trang sức vàng: trọng lượng vàng × giá vàng PNJ niêm yết lúc giao dịch. Trang sức gắn đá: theo tình trạng thực tế và giá thị trường, không còn tỷ lệ cố định. Áp dụng từ 01/12/2026 đến khi có thông báo mới. | 9.2 |
+| 14 | Mua trang sức từ 01/12/2026, sau này bán lại tính thế nào? | Trang sức vàng: trọng lượng vàng × giá vàng PNJ niêm yết lúc giao dịch. Trang sức gắn đá: theo tình trạng thực tế và giá thị trường. Chỉ áp dụng cho hóa đơn từ 01/12/2026 đến khi có thông báo mới. | 9.2 |
 | 15 | Kim cương mua trước 01/12/2026, PNJ xử lý thế nào? | Từ 08/12/2026 có Chương trình Chuyển đổi quyền lợi: (A) giữ sản phẩm, nhận giá trị đồng hành dùng trong 60 ngày; (B) nâng cấp sang sản phẩm mới. Không có phương án tiền mặt. Nhân viên tư vấn mức cụ thể và hẹn lịch. | 9.4 |
 | 16 | Bán lại vàng cho PNJ thì khi nào có tiền? | Vàng miếng, nhẫn khoen, trang sức không gắn đá, trang sức Ý, CZ, ECZ, trang sức 22K đến 24K: 100% vào ngày giao dịch hoặc ngày kế tiếp (thông báo từ 21/11/2026). Giao dịch tại 117 cửa hàng được chỉ định; gọi hotline trước khi đến. | 9.5, 9.6 |
 | 17 | Trang sức vàng được bảo hành thế nào? | Miễn phí 6 tháng lỗi kỹ thuật và nước xi; đánh bóng, siêu âm, thay CZ, ECZ miễn phí không thời hạn. Dây chuyền, lắc đứt gãy và hư hỏng do va đập không được bảo hành miễn phí. | 10.2, 10.3 |
